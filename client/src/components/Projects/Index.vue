@@ -31,13 +31,15 @@ export default {
   <table border="1">
     <tr>
       <th>Name</th>
+      <th>Description</th>
       <th>Status</th>
       <th>Action</th>
     </tr>
 
     <tr v-for="project in projects" :key="project.id">
-      <td>{{project.name}}</td>
-      <td>{{project.status}}</td>
+      <td>{{ project.name }}</td>
+      <td>{{ project.description }}</td>
+      <td>{{ project.status }}</td>
 
       <td>
         <router-link :to="'/project/' + project.id">Show</router-link>
